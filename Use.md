@@ -1,6 +1,8 @@
 To use this library you need to import it first
 
 ## Available functions
+* ConfigCheck()
+   - Loads IBMQ profile, if it fails, it will try to load token from token.txt
 * ChooseBackend()
    - Chooses least busy backend, if not found, returns local qasm simulator
 * GenerateRandomFraction(accuracy)
