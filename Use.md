@@ -1,6 +1,8 @@
 To use this library you need to import it first
 
 ## Available functions
+* ChooseBackend()
+   - Chooses least busy backend, if not found, returns local qasm simulator
 * GenerateRandomFraction(accuracy)
    - Generates random number between 0 and 1 (including 0 and 1)
    - `accuracy` is an int, **must be higher than 1**
