@@ -1,4 +1,4 @@
-### To use this library you need to import it first
+To use this library you need to import it first
 
 ## Available functions
 * GenerateRandomFraction(accuracy)
