@@ -17,13 +17,15 @@ To use this library you need to import it first
    - `left` is a number
    - `right` is a number, **must be higher than `left`**
    - `accuracy` is an int, set by default to 16 and **must be higher than 1**
-
+* GetRoundFactor(accuracy)
+   - returns number of decimals to round to according to accuracy
+***
+## Private functions
 * ConfigCheck()
    - Loads IBMQ profile, if it fails, it will try to load token from token.txt
    - Profile is automatically loaded when qcpython is imported
 * ChooseBackend()
    - Chooses least busy backend, if not found, returns local qasm simulator
-* GetRoundFactor(accuracy)
-   - returns number of decimals to round to according to accuracy
+
 
 
