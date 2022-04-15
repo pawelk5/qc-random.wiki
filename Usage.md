@@ -14,6 +14,9 @@
 * GetRoundFactor(accuracy)
    - returns number of decimals to round to according to accuracy
 
+## IBMQ Provider
+If the account hasn't been saved on your device it will try to read the token from token.txt. If it fails the program will use local qasm simulator.
+
 ## Logs
 The program automatically generates logs in `qclog.txt`.
 
