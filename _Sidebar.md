@@ -4,4 +4,4 @@
 * ## Example
 
 # Internals
-* [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
+* ## [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
