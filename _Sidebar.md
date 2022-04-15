@@ -1,7 +1,8 @@
-# Quick start
-* ## [Setup](https://github.com/pk8868/qc-random/wiki/Setup)
-* ## [Usage](https://github.com/pk8868/qc-random/wiki/Usage)
-* ## [Example](https://github.com/pk8868/qc-random/wiki/Example-code)
+# [Home page](https://github.com/pk8868/qc-random/wiki)
+## Quick start
+* ### [Setup](https://github.com/pk8868/qc-random/wiki/Setup)
+* ### [Usage](https://github.com/pk8868/qc-random/wiki/Usage)
+* ### [Example](https://github.com/pk8868/qc-random/wiki/Example-code)
 
-# Internals
-* ## [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
+## Internals
+* ### [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
