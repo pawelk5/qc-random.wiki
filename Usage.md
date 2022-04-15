@@ -14,5 +14,7 @@
 * GetRoundFactor(accuracy)
    - returns number of decimals to round to according to accuracy
 
+## Logs
+The program automatically generates logs in `qclog.txt`.
 
 
