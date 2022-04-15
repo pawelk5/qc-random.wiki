@@ -1,4 +1,4 @@
-### Internal structure
+# Internal structure
 ## Classes
 * _QCLogging - built-in logger initialized when the library is imported
    - logger - Logger object from logging library
