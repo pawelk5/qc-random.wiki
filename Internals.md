@@ -11,5 +11,6 @@
 * ConfigCheck()
    - Loads IBMQ profile, if it fails, it will try to load token from token.txt
    - Profile is automatically loaded when qcpython is imported
-* ChooseBackend()
+* ChooseBackend(NotASimulator=False)
    - Chooses least busy backend, if not found, returns local qasm simulator
+      - If NotASimulator is equal to True then if no quantum device is avaliable it will return a string containing an error message otherwise it will return local qasm simulator
