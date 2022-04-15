@@ -5,7 +5,7 @@ print(qcrandom.QCRandom(1,100,64))
 print(qcrandom.QCRandom(-10,10))
 print(qcrandom.GenerateRandomFraction(8))
 ```
-The program will generate random number between 1 and 100 with accuracy equal to 64, between -10 and 10 with default accuracy and random fraction with accuracy of 8.<br>
+The program will generate random number between 1 and 100 with accuracy equal to 64, a number between -10 and 10 with default accuracy and random fraction with accuracy of 8.<br>
 Depending on the queues on quantum devices, this program can take anywhere from 1 to 2 minutes.
 
 ## Example output
