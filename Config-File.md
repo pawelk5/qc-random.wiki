@@ -5,7 +5,12 @@
 {
     "Expire": 600,
     "Log_File": "qcrandom.log",
-    "Exclusions": []
+    "Exclusions": [],
+
+    "Buffer": {
+        "Size": 100,
+        "Accuracy": 64
+    }
 }
 ```
 
@@ -13,6 +18,9 @@
 * `Log_File` defines localization of log file
 * `Exclusions` is a list and defines which backends are excluded from use
    * You can check which backends are failing in log file
+* `Buffer` is a buffer of random numbers between 0 and 1
+   * `Size` is maximum size of the buffer
+   * `Accuracy` is the accuracy of generated numbers
 
 If any setting is missing in config file, default value will be used.
 
