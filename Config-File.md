@@ -15,3 +15,6 @@
    * You can check which backends are failing in log file
 
 If any setting is missing in config file, default value will be used.
+
+## In code
+Configuration file is loaded **automatically** when the library is imported. You can reload configuration file using `LoadConfig` function. For more see [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
