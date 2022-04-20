@@ -15,6 +15,9 @@
       - return number is automatically rounded according to accuracy
 * GetRoundFactor(accuracy)
    - returns number of decimals to round to according to accuracy
+* LoadConfig()
+   - loads config file
+   - ### Available only in dev branch
 
 ## IBMQ Provider
 If the account hasn't been saved on your device it will try to read the token from token.txt. If it fails the program will use local qasm simulator.
