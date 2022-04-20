@@ -1,3 +1,4 @@
+# Right now this feature is available only in dev branch!
 ## Here's default config file:
 ```json
 {
