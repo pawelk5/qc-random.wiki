@@ -1,7 +1,10 @@
 # Internal structure
 ## Classes
+* _QCConfig - built-in representation of config file
+   - LoadConfig() - loads config from config.json
+   - ### ONLY IN DEV BRANCH
 * _QCLogging - built-in logger initialized when the library is imported
-   - logger - Logger object from logging library
+   - logger - Logger object from python logging library
    - _QCLogging object is automatically created as _qclogger
 * _QCBackend - built-in backend handler
    - Updates backend automatically
