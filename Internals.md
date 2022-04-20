@@ -11,6 +11,9 @@
    - Updates backend automatically
    - _QCBackend object is automatically created as _qcbackend
 
+## Variables
+* `_qcbuffer` - buffer holding numbers between 0 and 1
+   - ### Avaliable only in dev branch
 ## Private functions
 * ConfigCheck()
    - Loads IBMQ profile, if it fails, it will try to load token from token.txt
@@ -18,3 +21,8 @@
 * ChooseBackend(NotASimulator=False)
    - Chooses least busy backend, if not found, returns local qasm simulator
       - If NotASimulator is equal to True then if no quantum device is avaliable it will return a string containing an error message otherwise it will return local qasm simulator
+* GenerateBuffer(accuracy, buffersize)
+   - Fills `_qcbuffer` with numbers between 0 and 1 with specified accuracy
+   - `accuracy` means the same and has the same requirements like in GenerateRandomFraction and QCRandom functions
+   - `buffersize` specifies number of numbers that are created
+   - ### Avaliable only in dev branch
