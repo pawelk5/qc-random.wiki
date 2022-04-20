@@ -2,6 +2,7 @@
 ## Classes
 * _QCConfig - built-in representation of config file
    - LoadConfig() - loads config from config.json
+   - _QCConfig object is automatically created as _qcconfig
    - ### ONLY IN DEV BRANCH
 * _QCLogging - built-in logger initialized when the library is imported
    - logger - Logger object from python logging library
