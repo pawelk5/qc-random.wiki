@@ -1,0 +1,15 @@
+## Here's default config file:
+```json
+{
+    "Expire": 600,
+    "Log_File": "qcrandom.log",
+    "Exclusions": []
+}
+```
+
+* `Expire` defines the minimum time between changing backends in seconds
+* `Log_File` defines localization of log file
+* `Exclusions` is a list and defines which backends are excluded from use
+   * You can check which backends are failing in log file
+
+If any setting is missing in config file, default value will be used.
