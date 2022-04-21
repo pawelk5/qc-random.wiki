@@ -26,3 +26,5 @@
    - `accuracy` means the same and has the same requirements like in GenerateRandomFraction and QCRandom functions
    - `buffersize` specifies number of numbers that are created
    - ### Avaliable only in dev branch
+* CheckBufferState()
+   - If buffer is empty it will call GenerateBuffer with parameters specified in config file
