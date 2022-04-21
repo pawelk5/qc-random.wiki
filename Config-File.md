@@ -1,5 +1,4 @@
-# Right now this feature is available only in dev branch!
-### The configuration file must be located in program's running directory and be called **config.json**.
+### The configuration file must be located in your program's running directory and be called **config.json**.
 ## Here's default config file:
 ```json
 {
