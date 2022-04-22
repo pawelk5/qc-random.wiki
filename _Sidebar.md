@@ -7,3 +7,4 @@
 * ### [Config file](https://github.com/pk8868/qc-random/wiki/Config-File)
 ## Internals
 * ### [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
+* ### [How it works](https://github.com/pk8868/qc-random/wiki/How-it-works)
