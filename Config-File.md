@@ -17,6 +17,7 @@
 * `Log_File` defines localization of log file
 * `Exclusions` is a list and defines which backends are excluded from use
    * You can check which backends are failing in log file
+   * Backend names must be in quotes and separated by comma
 * `Buffer` is a buffer of random numbers between 0 and 1
    * `Size` is maximum size of the buffer
    * `Accuracy` is the accuracy of generated numbers
