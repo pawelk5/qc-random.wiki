@@ -16,7 +16,7 @@ Depending on the queues on quantum devices, this program can take anywhere from 
 ```
 
 ## Logs
-This program automatically generates logs in `qclog.txt`. After running this program you may see something like this:
+This program automatically generates logs in file specified in config file. After running this program you may see something like this:
 ```
 2022-04-15 10:17:53,011: INFO> Loading account...
 2022-04-15 10:17:58,418: INFO> Account loaded succesfully!
