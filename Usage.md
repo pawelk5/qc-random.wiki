@@ -5,13 +5,13 @@
    - `right` is a number, **must be higher than `left`**
    - `accuracy` is an int, set by default to 16 and **must be higher than 1**
       - accuracy defines how many possible outcomes the function can return
-      - possible outcomes are equal to `2^accuracy`
+      - number of possible outcomes are equal to `2^accuracy`
       - return number is automatically rounded according to accuracy
 * GenerateRandomFraction(accuracy)
    - Generates random number between 0 and 1 (including 0 and 1)
    - `accuracy` is an int, **must be higher than 1**
       - accuracy defines how many possible outcomes the function can return
-      - possible outcomes are equal to `2^accuracy`
+      - number of possible outcomes are equal to `2^accuracy`
       - return number is automatically rounded according to accuracy
 * GetRoundFactor(accuracy)
    - returns number of decimals to round to according to accuracy
