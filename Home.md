@@ -1,4 +1,4 @@
 # Welcome to qcrandom wiki home page!
+qcrandom is a python library which provides easy way to generate random numbers on quantum computers. Quantum computers allow us to generate truly random numbers.
 
-To learn how to setup up the library, see [Setup](https://github.com/pk8868/qc-random/wiki/Setup)<br>
-To learn how to use qcrandom, see [Usage](https://github.com/pk8868/qc-random/wiki/Usage)
+Other wiki pages are avaliable in the sidebar!
