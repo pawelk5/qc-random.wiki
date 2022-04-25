@@ -11,8 +11,9 @@ and this is the same circuit on quantum computer.
 ![circuit-l2a4czr2](https://user-images.githubusercontent.com/87194023/164630499-d6622d06-9655-4cc9-a63f-aac58a9f2988.png)
 
 This circuit passes one qubit through Hadamard gate, measures it and restarts it. Number of these operations is specified in the accuracy parameter.
-Value returned by this circuit will have 2 decimal numbers.
+Value returned by this circuit will have `2` decimal numbers.
 
+## Other example circuits
 Higher accuracy will result in more decimal numbers in return value. Here's circuit with accuracy = 16:
 ```
        ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     ┌───┐┌─┐     »
@@ -26,7 +27,7 @@ c0: 16/══════╩════════════╩════�
 «c0: 16/══════╩════════════╩════════════╩════════════╩═
 «             12           13           14           15
 ```
-Value returned by this circuit will have 4 decimal numbers.
+Value returned by this circuit will have `4` decimal numbers.
 
 And here's circuit with default accuracy:
 ```
