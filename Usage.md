@@ -18,7 +18,7 @@
 * LoadConfig()
    - loads config file
 
-## IBMQ Provider
+## Using quantum computers at IBM (IBMQ Provider)
 If the account hasn't been saved on your device it will try to read the token from token.txt. If it fails the program will use local qasm simulator.
 
 ## Logs
