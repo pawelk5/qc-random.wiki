@@ -17,6 +17,7 @@
    - returns number of decimals to round to according to accuracy
 * LoadConfig()
    - loads config file
+   - it can't change log file
 
 ## Using quantum computers at IBM (IBMQ Provider)
 If the account hasn't been saved on your device it will try to read the token from token.txt. If it fails the program will use local qasm simulator.
