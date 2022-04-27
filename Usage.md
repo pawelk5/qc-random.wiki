@@ -10,8 +10,7 @@
 * GetRoundFactor(accuracy)
    - returns number of decimals to round to according to accuracy
 * LoadConfig()
-   - loads config file
-   - it can't change log file
+   - loads setting from the config file
 * GetBufferSize()
    - returns current buffer size
 
