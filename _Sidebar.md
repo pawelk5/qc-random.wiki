@@ -7,8 +7,8 @@
 * ### [Config file](https://github.com/pk8868/qc-random/wiki/Config-File)
 ## Internals
 * ### [How it works](https://github.com/pk8868/qc-random/wiki/How-it-works)
-   * [Quantum circuits](https://github.com/pk8868/qc-random/wiki/How-it-works#circuits)
-   * [Calculating end-result](https://github.com/pk8868/qc-random/wiki/How-it-works#calculating-end-result)
-   * [Multithreading](https://github.com/pk8868/qc-random/wiki/How-it-works#multithreading)
+   * **[Quantum circuits](https://github.com/pk8868/qc-random/wiki/How-it-works#circuits)**
+   * **[Calculating end-result](https://github.com/pk8868/qc-random/wiki/How-it-works#calculating-end-result)**
+   * **[Multithreading](https://github.com/pk8868/qc-random/wiki/How-it-works#multithreading)**
 * ### [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
 
