@@ -9,7 +9,9 @@
 * _QCBackend - built-in backend handler
    - Updates backend automatically
    - _QCBackend object is automatically created as _qcbackend
-
+* _QCThreading - built-in multithreading handler
+   - Contains second buffer (which gets copied when main buffer is empty)
+   - Contains Thread object, which handles generating numbers in the background
 ## Variables
 * `_qcbuffer` - buffer holding numbers between 0 and 1
 ## Private functions
@@ -31,3 +33,5 @@
       - accuracy defines how many possible outcomes the function can return
       - number of possible outcomes are equal to `2^accuracy`
       - return number is automatically rounded according to accuracy
+* _QCGenerateBuffer()
+   - Wrapper around GenerateBuffer, passing accuracy and buffersize from config file
