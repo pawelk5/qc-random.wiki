@@ -65,3 +65,6 @@ c0: 64/══════╩════════════╩════�
 Pretty long, isn't it?
 ## Calculating end-result
 The end result is a number between 0 and 1, so the program converts the measured binary values to a number and devides it by `2^accuracy - 1`. When using QCRandom function, generated number is multiplied by `|left - right|` and `left` is added to the value. The return value is rounded to the number of digits in `2^accuracy`.
+
+## Multithreading
+When you import qcrandom or when the size of the main buffer is lower than threshold (percentage) specified in the config file, the second thread will start working in the background. When the main buffer is empty, the values from secondary buffer will be copied to the main buffer.
