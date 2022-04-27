@@ -25,3 +25,9 @@
    - `buffersize` specifies number of numbers that are created
 * CheckBufferState()
    - If buffer is empty it will call GenerateBuffer with parameters specified in config file
+* GenerateRandomFraction(accuracy)
+   - Generates random number between 0 and 1 (including 0 and 1)
+   - `accuracy` is an int, **must be higher than 1**
+      - accuracy defines how many possible outcomes the function can return
+      - number of possible outcomes are equal to `2^accuracy`
+      - return number is automatically rounded according to accuracy
