@@ -14,4 +14,4 @@ You can get the token at [Quantum Computing IBM](https://quantum-computing.ibm.c
 
 Without the token, qcrandom will use local simulator (qasm_simulator).
 ## Importing library
-To use this library after installing simply use `import qcrandom` in your source file to import it. You need `config.json` file in working directory.
+To use this library after installing simply use `import qcrandom` in your source file to import it.
