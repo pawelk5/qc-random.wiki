@@ -8,7 +8,8 @@
 
     "Buffer": {
         "Size": 100,
-        "Accuracy": 64
+        "Accuracy": 64,
+        "Refill": 0.5
     }
 }
 ```
@@ -21,7 +22,9 @@
 * `Buffer` is a buffer of random numbers between 0 and 1
    * `Size` is maximum size of the buffer
    * `Accuracy` is the accuracy of generated numbers
-
+   * `Refill` is a percentage defining when the second thread will start working represented as a number between 0 and 1
+      * default value is 0.5, it means that the buffer will refill when its size is lower than `50%` of the original size
+      * when value is set to 0.1, it means that the buffer will refill when its size is lower than `10%` of the original size
 If any setting is missing in config file, default value will be used.
 
 ## In code
