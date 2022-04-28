@@ -1,3 +1,5 @@
+# What's new?
+
 ## 0.2-3
 - Multithreading (filling buffer in the background)
 - New log options - logging to the console
