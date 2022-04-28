@@ -18,6 +18,6 @@
 If the account hasn't been saved on your device it will try to read the token from token.txt. If it fails the program will use local qasm simulator.
 
 ## Logs
-The program automatically generates logs in file specified in config file (by default `qcrandom.log`).
+The program automatically generates logs in file specified in config file (by default `qcrandom.log`). You can learn more about them on [Logging system](https://github.com/pk8868/qc-random/wiki/Logging-system) page.
 
 
