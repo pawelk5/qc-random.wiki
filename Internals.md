@@ -35,3 +35,4 @@
       - return number is automatically rounded according to accuracy
 * _QCGenerateBuffer()
    - Wrapper around GenerateBuffer, passing accuracy and buffersize from config file
+   - Used by _QCThreading class to do multithreading easier
