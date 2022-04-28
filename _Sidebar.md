@@ -5,6 +5,10 @@
 ## Use
 * ### [Usage](https://github.com/pk8868/qc-random/wiki/Usage)
 * ### [Config file](https://github.com/pk8868/qc-random/wiki/Config-File)
+* ### [Logs](https://github.com/pk8868/qc-random/wiki/Logging-system)
+## Release notes
+* ### [Changelog](https://github.com/pk8868/qc-random/wiki/Changelog)
+
 ## Internals
 * ### [How it works](https://github.com/pk8868/qc-random/wiki/How-it-works)
    * **[Quantum circuits](https://github.com/pk8868/qc-random/wiki/How-it-works#circuits)**
