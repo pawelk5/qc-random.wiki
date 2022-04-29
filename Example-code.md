@@ -12,19 +12,3 @@ Depending on the queues on quantum devices, this program can take anywhere from 
 5.4435
 6.226570562074873
 ```
-
-## Logs
-This program automatically generates logs in file specified in config file. After running this program you may see something like this:
-```
-2022-04-22 09:20:46,853: INFO> Loading account...
-2022-04-22 09:20:52,513: INFO> Account loaded succesfully!
-2022-04-22 09:20:52,513: INFO> Selecting backend...
-2022-04-22 09:21:02,548: INFO> Selected ibmq_quito!
-Fri Apr 22 09:21:09 2022
-Job Status: job is being validated
-Job Status: job is queued (3)     
-Job Status: job is queued (2)     
-Job Status: job is queued (1)     
-Job Status: job is actively running
-Job Status: job has successfully run
-```
