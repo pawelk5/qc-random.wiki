@@ -15,4 +15,7 @@
    * **[Calculating end-result](https://github.com/pk8868/qc-random/wiki/How-it-works#calculating-end-result)**
    * **[Multithreading](https://github.com/pk8868/qc-random/wiki/How-it-works#multithreading)**
 * ### [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
+## Older versions
+* ### 0.2-3
+
 
