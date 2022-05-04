@@ -17,3 +17,5 @@
 * ### [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
 ## Older versions
 * ### [0.2-x](https://github.com/pk8868/qc-random/wiki/0.2)
+   * **[Config file](https://github.com/pk8868/qc-random/wiki/0.2#config-file)**
+   * **[Usage](https://github.com/pk8868/qc-random/wiki/0.2#usage)**
