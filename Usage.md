@@ -8,6 +8,7 @@
       - number of possible outcomes are equal to `2^accuracy`
       - return number is automatically rounded according to accuracy
    - If there are no avaliable numbers it will wait untill refilling ends
+      - You can check if there are any numbers avaliable using `GetNumberCount()` function
 * GetRoundFactor(accuracy)
    - returns number of decimals to round to according to accuracy
 * LoadConfig()
