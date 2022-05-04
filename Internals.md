@@ -31,8 +31,10 @@
    - Wrapper around GenerateBuffer, passing accuracy and buffersize from config file
    - Used by _QCThreading class to do multithreading easier
 * GetMainBufferSize()
-   - Returns main buffers size
+   - Returns main buffer size
 * CalculateFraction(strValue, accuracy)
    - Calculates number between 0 and 1 based on binary numbers returned from qiskit job
 * GetNumber()
    - Returns first number from buffer and removes it off the list
+* GetRefillThreshold()
+   - Returns main buffer size threshold, below which refilling will start in the background
