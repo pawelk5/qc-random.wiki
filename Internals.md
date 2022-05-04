@@ -38,5 +38,5 @@
    - Used by _QCThreading class to do multithreading easier
 * GetMainBufferSize()
    - Returns main buffers size
-* CalculateFraction(number, accuracy)
+* CalculateFraction(strValue, accuracy)
    - Calculates number between 0 and 1 based on binary numbers returned from qiskit job
