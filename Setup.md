@@ -4,7 +4,7 @@
 * Qiskit >= 0.36.0, [Qiskit page](https://qiskit.org)
 
 ## Installing
-If you want to install this library simply use `pip install qcrandom` (since 0.2) and it will be automatically installed with all dependencies.
+If you want to install this library simply use `pip install qcrandom` (since 0.2-1) and it will be automatically installed with all dependencies.
 
 ## Initial configuration
 In order to use IMBQ devices you need to execute this line in Python on your device
