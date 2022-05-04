@@ -7,6 +7,7 @@
       - accuracy defines how many possible outcomes the function can return
       - number of possible outcomes are equal to `2^accuracy`
       - return number is automatically rounded according to accuracy
+   - If there are no avaliable numbers it will wait untill refilling ends
 * GetRoundFactor(accuracy)
    - returns number of decimals to round to according to accuracy
 * LoadConfig()
