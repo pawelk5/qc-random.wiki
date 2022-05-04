@@ -40,3 +40,5 @@
    - Returns main buffers size
 * CalculateFraction(strValue, accuracy)
    - Calculates number between 0 and 1 based on binary numbers returned from qiskit job
+* GetNumber()
+   - Returns first number from buffer and removes it off the list
