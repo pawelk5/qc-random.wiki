@@ -36,3 +36,5 @@
 * _QCGenerateBuffer()
    - Wrapper around GenerateBuffer, passing accuracy and buffersize from config file
    - Used by _QCThreading class to do multithreading easier
+* GetMainBufferSize()
+   - Returns main buffers size
