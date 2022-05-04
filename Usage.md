@@ -11,7 +11,7 @@
    - returns number of decimals to round to according to accuracy
 * LoadConfig()
    - loads setting from the config file
-* GetBufferSize()
+* GetNumberCount()
    - returns number of avaliable numbers (main and secondary buffer sizes combined)
 
 ## Using quantum computers at IBM (IBMQ Provider)
