@@ -15,6 +15,7 @@
    * **[Calculating end-result](https://github.com/pk8868/qc-random/wiki/How-it-works#calculating-end-result)**
    * **[Multithreading](https://github.com/pk8868/qc-random/wiki/How-it-works#multithreading)**
 * ### [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
+* ### [Initialization order](https://github.com/pk8868/qc-random/wiki/Initialization)
 ## Older versions
 * ### [0.2-x](https://github.com/pk8868/qc-random/wiki/0.2)
    * **[Config file](https://github.com/pk8868/qc-random/wiki/0.2#config-file)**
