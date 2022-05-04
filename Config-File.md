@@ -18,6 +18,7 @@
    * When the value is set to `stderr` the logs will be printed out to the stderr stream
    * You can specify multiple logging outputs
    * You can insert empty list here, then logs won't be emitted anywhere
+   * You can learn more about logging system [here](https://github.com/pk8868/qc-random/wiki/Logging-system)
 * `Exclusions` is a list and defines which backends are excluded from use
    * You can check which backends are failing in log file
    * Backend names must be in quotes and separated by comma
