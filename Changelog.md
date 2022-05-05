@@ -2,7 +2,9 @@
 ## 0.3-1
 - Logging system rework
 - Configuration system rework
+- New user utility functions
 - Bug fixes and optimization
+- Flask website
 
 ## 0.2-3
 - Multithreading (filling buffer in the background)
