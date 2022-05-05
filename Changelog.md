@@ -1,4 +1,8 @@
 # What's new?
+## 0.3-1
+- Logging system rework
+- Configuration system rework
+- Bug fixes and optimization
 
 ## 0.2-3
 - Multithreading (filling buffer in the background)
