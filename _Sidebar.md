@@ -16,3 +16,6 @@
    * **[Multithreading](https://github.com/pk8868/qc-random/wiki/How-it-works#multithreading)**
 * ### [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
 * ### [Initialization order](https://github.com/pk8868/qc-random/wiki/Initialization)
+
+## Website
+* ### [Site](https://github.com/pk8868/qc-random/wiki/Site)
