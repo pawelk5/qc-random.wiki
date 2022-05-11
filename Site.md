@@ -15,3 +15,5 @@ Then you can run it using:
 python viev.py
 ```
 Or build a docker image using docker's build command.
+
+You also need to include token.txt with your token.
