@@ -16,4 +16,4 @@ python viev.py
 ```
 Or build a docker image using docker's build command.
 
-You also need to include token.txt with your docker image.
+You also need to include `token.txt` with your IBM Quantum token if you want to use quantum devices.
