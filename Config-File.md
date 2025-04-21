@@ -16,7 +16,7 @@
    * You can specify multiple logging outputs
    * Logging outputs must be in quotes and separated by comma
    * You can insert empty list here, then logs won't be emitted anywhere
-   * You can learn more about logging system [here](https://github.com/pk8868/qc-random/wiki/Logging-system)
+   * You can learn more about logging system [here](https://github.com/pawelk5/qc-random/wiki/Logging-system)
 * `BackendExpireTime` defines the minimum time between changing backends in seconds
    * Changing backends (quantum computers) is time-expensive, so it is recommended to leave this value between 5 and 10 minutes
 * `BackendExclusions` is a list and defines which backends are excluded from use
@@ -32,4 +32,4 @@
 If any setting is missing in config file, default value will be used.
 
 ## In code
-Configuration file is loaded **automatically** when the library is imported. You can reload configuration file using `LoadConfig` function. For more see [Internals](https://github.com/pk8868/qc-random/wiki/Internals)
+Configuration file is loaded **automatically** when the library is imported. You can reload configuration file using `LoadConfig` function. For more see [Internals](https://github.com/pawelk5/qc-random/wiki/Internals)
